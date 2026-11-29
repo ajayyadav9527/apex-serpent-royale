@@ -4,3 +4,10 @@ img { border-radius: 1rem; } h1 { line-height: 1.15; font-size: clamp(1.8rem,5vw
 details { border-block: 1px solid #ffffff44; padding: .8rem 0; } summary { cursor: pointer; padding: .35rem; }
 a { color: #5ef6ff; display: inline-block; padding: .7rem; } .play { background: #5ef6ff; color: #131024; border-radius: .6rem; font-weight: bold; }
 footer { margin-top: 1rem; }
+
+#choices { margin: 1rem 0; padding: 0; border: 0; }
+#choices legend { margin-bottom: .5rem; }
+#choices button { display: block; width: 100%; text-align: left; margin: .4rem 0; padding: .75rem 1rem; font: inherit; color: inherit; background: transparent; border: 1px solid #8894a8; border-radius: .5rem; cursor: pointer; }
+#choices button:focus-visible { outline: 3px solid #5ef6ff; }
+#choices .solution { border-color: #5ef6ff; color: #5ef6ff; font-weight: bold; }
+#choices button:disabled { cursor: default; opacity: 1; }

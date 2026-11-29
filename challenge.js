@@ -15,8 +15,20 @@ function count(event) {
     referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {});
 }
 
-document.querySelector('details').addEventListener('toggle', event => {
-  if (event.currentTarget.open) count('answer');
+const choices = document.querySelector('#choices');
+const explanation = document.querySelector('details');
+const feedback = document.querySelector('#feedback');
+const solution = choices.querySelector('[data-correct]');
+choices.addEventListener('click', event => {
+  const choice = event.target.closest('button');
+  if (!choice || choices.disabled) return;
+  choices.disabled = true;
+  solution.classList.add('solution');
+  const result = choice === solution ? 'Correct!' : 'Answer: ' + solution.textContent + '.';
+  feedback.textContent = result + ' ' + explanation.querySelector('strong').nextSibling.textContent.trim();
+  count('answer');
 });
+choices.hidden = false;
+explanation.hidden = true;
 document.querySelector('.play').addEventListener('click', () => count('telegram'));
 document.querySelector('footer a').addEventListener('click', () => count('share'));
