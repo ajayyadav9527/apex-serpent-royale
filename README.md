@@ -1,5 +1,8 @@
 # 🐍 Apex Serpent 3D Royale
 
+[Choose a free Telegram game and challenge a friend](https://ajayyadav9527.github.io/football-quiz-tma/games.html)
+
+
 [![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-00f3ff?style=for-the-badge&logo=github)](https://ajayyadav9527.github.io/apex-serpent-royale/)
 [![Telegram Mini App](https://img.shields.io/badge/Telegram-Mini%20App-24A1DE?style=for-the-badge&logo=telegram)](https://t.me/ApexSerpent3DRoyaleBot)
 [![Discord Activity](https://img.shields.io/badge/Discord-Embedded%20Activity-5865F2?style=for-the-badge&logo=discord)](https://discord.com)
