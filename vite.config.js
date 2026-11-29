@@ -10,6 +10,8 @@ const staticAssets = [
   'app_icon_favicon.png',
   'app_icon_touch.png',
   'game_banner.png',
+  'challenge.html',
+  'challenge.css',
   'robots.txt',
   'sitemap.xml',
 ];

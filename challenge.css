@@ -1,0 +1,6 @@
+:root { color-scheme: dark; font: 17px/1.55 system-ui,sans-serif; background: #131024; color: white; }
+main { max-width: 34rem; margin: auto; padding: clamp(1rem,5vw,4rem); }
+img { border-radius: 1rem; } h1 { line-height: 1.15; font-size: clamp(1.8rem,5vw,3rem); }
+details { border-block: 1px solid #ffffff44; padding: .8rem 0; } summary { cursor: pointer; padding: .35rem; }
+a { color: #5ef6ff; display: inline-block; padding: .7rem; } .play { background: #5ef6ff; color: #131024; border-radius: .6rem; font-weight: bold; }
+footer { margin-top: 1rem; }
