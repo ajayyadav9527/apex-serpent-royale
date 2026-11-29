@@ -12,6 +12,7 @@ const staticAssets = [
   'game_banner.png',
   'challenge.html',
   'challenge.css',
+  'challenge.js',
   'robots.txt',
   'sitemap.xml',
 ];
