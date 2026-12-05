@@ -3351,12 +3351,8 @@
 
       async function triggerTelegramRewarded(source) {
         const show = await loadRewardSdk();
-        return show({
-          type: 'end',
-          ymid: crypto.randomUUID(),
-          requestVar: source,
-          timeout: 10
-        });
+        const ymid = window.crypto?.randomUUID?.() || `${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
+        return show({ ymid, requestVar: source });
       }
 
       async function triggerTelegramPopup() {
